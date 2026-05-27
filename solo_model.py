@@ -1,7 +1,6 @@
 # The point of this is to just show that Langchan can make code for
 # any generic model it wants
 
-import requests
 from dotenv import load_dotenv
 
 from langchain.chat_models import init_chat_model
